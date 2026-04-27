@@ -1,0 +1,177 @@
+*{
+    margin:0px;
+    padding:0;
+    box-sizing:border-box;
+
+}
+
+.box{
+    display:flex;
+    justify-content:center;
+    align-content: center;
+    margin-top:90px;
+    flex-wrap:wrap;
+}
+
+body{
+    background-color:#110836;
+}
+
+#caption{
+    color:#1C0C5B;
+    padding-top:5px;
+}
+#name{
+    color:#C996CC;
+    padding-top:0px;
+    padding-bottom:10px;
+}
+#about{
+    color:#4a3a91;
+}
+
+.cross{
+    opacity:0.7;
+    height:19px;
+}
+
+.cross:hover{
+    opacity:1;
+    transition:all 2s ease;
+    cursor:pointer;
+}
+
+.card1part3 label{
+    font-weight:bold;
+    padding-top:20px;
+    padding-right:5px;
+    background-color:#110836;
+    color:#C996CC;
+    border: 4px solid #C996CC;
+    border-radius:20px;
+    padding-bottom:20px;
+    padding-left:5px;
+    opacity:0.5;
+}
+.card1part3 label:hover{
+    opacity:1;
+    transition: all 1s ease;
+    cursor:pointer;
+}
+.card{
+    margin:10px;
+    padding:10px;
+    height: 456px;
+    width:360px;
+    border-radius:20px;}
+
+#card2{
+    display:none;
+    transition: all 1s ease;
+    padding-bottom:30px;
+    background-color: #C996CC;
+    border: 5px solid #4a3a91;
+
+    /* color:#C996CC; */
+}
+
+#knowmore{
+    display:none;
+}
+
+
+#card1{
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    padding-top:30px;
+    background-color: #4a3a91;
+    color: #C996CC;
+    border: 5px solid #C996CC;
+
+}
+
+#card1part1{
+    color:#1C0C5B;
+}
+#card1 img{
+    height:290px;
+    padding-top:0;
+    opacity:0.9;
+    padding-top:10px;
+    transition: all 0.3s ease;
+
+
+}
+#connection{
+    color:#4a3a91;
+}
+.connection{
+    padding-top:10px;
+    display:flex;
+    justify-content:space-evenly
+}
+
+.top{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    width:100%;
+}
+
+
+
+#name{
+    line-height:3px;
+}
+
+.checkk{
+    display:flex;
+    justify-content:space-between;
+}
+
+#card1:has(#knowmore:checked) ~ #card2 {
+    display:flex;
+    flex-direction:column;
+    justify-content:space-evenly;
+    align-items:center;
+
+}
+
+.card2part3{
+    opacity:0.7;
+    transition: all 0.3s ease;
+
+}
+
+.card2part3:hover{
+    opacity:1;
+}
+
+#card1 img:hover{
+    opacity:1;
+    cursor:grab;
+}
+
+.card2part2{
+    border:3px solid #993e9e;
+    border-radius:10px;
+    transition:all 0.3s ease;
+}
+.card2part2 p{
+    color:#221657;
+    text-align: justify;
+    padding:10px;
+    font-weight:bold;
+    transition: all 0.3s ease;
+}
+
+.card2part2 p:hover{
+    font-weight:bolder;
+}
+
+.card2part2:hover{
+    scale: 1.05;
+}
+
